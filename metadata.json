@@ -1,0 +1,6 @@
+{
+  "name": "ICSF Platform",
+  "description": "A high-fidelity social media platform inspired by Facebook and Messenger, designed by Dev Somser SA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
